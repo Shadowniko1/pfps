@@ -71,4 +71,4 @@
 > **made with love, for others🖤**
 
 ### Socials 
-*[`discord`](https://discord.gg/shadowarmy)* | *[`hoodrich`](https://hoodri.ch/_)*
+*[`discord`](https://discord.gg/htvkytAzGU)* | *[`hoodrich`](https://hoodri.ch/_)* | *[`website`](https://Shadowniko1.github.io)*
