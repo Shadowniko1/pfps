@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="A profile picture collection.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="pfps — shadow">
+  <meta property="og:description" content="A profile picture collection.">
+  <meta property="og:image" content="preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="preview.png">
+  <link rel="icon" type="image/jpeg" href="https://github.com/Shadowniko1/pfps/blob/main/storage/pfp..jpg?raw=true">
+  <link rel="apple-touch-icon" href="https://github.com/Shadowniko1/pfps/blob/main/storage/pfp..jpg?raw=true">
+  <title>pfps — shadow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="pfps"><img class="mark" src="https://github.com/Shadowniko1/pfps/blob/main/storage/pfp..jpg?raw=true" alt=""><span class="brand-name">shadow<span class="slash">/</span><span class="sub">pfps</span></span></a>
+    <div class="right">
+      <span class="status-dots" title="Repository status"><i></i><i></i><i></i></span>
+      <a class="source" href="https://github.com/Shadowniko1/pfps" target="_blank" rel="noreferrer">source ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="tools">
+      <div class="count"><span id="count">—</span><span class="count-label">items</span></div>
+      <div class="controls">
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search" autocomplete="off" aria-label="Search images"></label>
+        <select id="sort" aria-label="Sort images"><option value="default">Latest</option><option value="number">1–124</option><option value="random">Random</option></select>
+      </div>
+    </div>
+    <section id="gallery" class="gallery" aria-live="polite">
+      <div class="loading"><span class="spinner"></span></div>
+    </section>
+    <div id="empty" class="empty" hidden>Nothing found.</div>
+    <div class="bottom"><span>shadow / niko1</span><a href="https://github.com/Shadowniko1/pfps" target="_blank" rel="noreferrer">view repository ↗</a></div>
+  </main>
+
+  <div class="viewer" id="viewer" aria-hidden="true">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <button class="nav prev" id="prev" aria-label="Previous image">←</button>
+    <div class="viewer-content">
+      <div class="viewer-image-wrap"><img id="large-image" alt=""></div>
+      <div class="viewer-meta"><span id="image-name">—</span><div><a id="open-original" target="_blank" rel="noreferrer">open ↗</a><button id="copy-link">copy link</button></div></div>
+    </div>
+    <button class="nav next" id="next" aria-label="Next image">→</button>
+    <div class="viewer-index" id="viewer-index">01 / 01</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
